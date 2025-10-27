@@ -1,0 +1,322 @@
+/* Reset styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body and General Styles */
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    display: flex;
+    background: #333;
+}
+
+/* Navbar */
+header {
+    width: 100%;
+    background-color: #333;
+    padding: 10px 0;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.logo a {
+    color: #fff;
+    font-size: 1.5em;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.search-bar {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.search-bar input {
+    width: 60%;
+    padding: 8px 15px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    font-size: 1em;
+}
+
+.auth-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.auth-buttons .signin-btn,
+.auth-buttons .signup-btn {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+.auth-buttons .signin-btn {
+    background-color: #333;
+    color: #fff;
+}
+
+.auth-buttons .signup-btn {
+    background-color: #fff;
+    color: #333;
+}
+
+/* Sidebar */
+.sidebar {
+    position: fixed;
+    top: 150px; /* Align under the navbar */
+    left: 0;
+    width: 200px;
+    height: calc(100% - 50px);
+    background-color: #333;
+    padding-top: 20px;
+}
+
+.sidebar ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.sidebar ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.1em;
+    display: block;
+    padding: 10px;
+    transition: background-color 0.3s;
+}
+
+.sidebar ul li a:hover {
+    background-color: white;
+    color: #333;
+    border-radius: 5px;
+}
+
+/* Main Content Area */
+.main-content {
+    margin-left: 220px; /* Space for the sidebar */
+    padding: 80px 20px 20px 20px; /* Additional padding to avoid the fixed navbar */
+    width: 100%;
+}
+
+/* Popular Artists Section */
+.popular-artists {
+    margin-top: 20px;
+}
+
+.popular-artists h3 {
+    font-size: 1.8em;
+    color: white;
+    margin-bottom: 15px;
+}
+
+/* Artist Cards - Horizontal Row */
+.artist-cards {
+    display: flex;
+    gap: 70px; /* Space between each card */
+    overflow-x: auto;
+    padding-bottom: 10px;
+    align-items: center; /* Center align items vertically */
+}
+
+/* Artist Card */
+.artist-card {
+    text-align: center;
+    width: 120px; /* Adjust as needed */
+    flex: 0 0 auto; /* Prevent shrinking */
+    position: relative; /* Position for the play button */
+}
+
+/* Image Container for Overlay */
+.image-container {
+    position: relative;
+}
+
+/* Circular Artist Image */
+.artist-card img {
+    width: 175px; /* Set equal width and height */
+    height: 175px;
+    object-fit: cover;
+    border-radius: 50%; /* Makes the image circular *//* Optional border color */
+}
+
+/* Play Button Styles */
+.play-button {
+    position: absolute;
+    bottom: 10px; /* Distance from the bottom */
+    right: -50px;  /* Distance from the right */
+    font-size: 2em; /* Adjust size as needed */
+    color: #fff; /* White color for play button */
+    display: none; /* Initially hidden */
+    cursor: pointer;
+    background-color: rgba(29, 185, 84, 0.8); /* Semi-transparent green background */
+    border-radius: 50%; /* Makes the background circular */
+    width: 50px; /* Width of the circular background */
+    height: 50px; /* Height of the circular background */
+    align-items: center; /* Center align items vertically */
+    justify-content: center; /* Center align items horizontally */
+    display: flex; /* Make the button a flex container to center the play icon */
+}
+
+/* Show Play Button on Hover */
+.artist-card:hover .play-button {
+    display: flex; /* Show play button when hovering over the artist card */
+}
+
+/* Artist Name Styles */
+.artist-name {
+    white-space: nowrap; /* Prevent text from wrapping to the next line */
+    margin-top: 5px; /* Space between image and name */
+    color: white;
+}
+
+.popular-albums {
+    margin-top: 20px;
+}
+
+.popular-albums h3 {
+    font-size: 1.8em;
+    color: white;
+    margin-bottom: 15px;
+}
+
+/* Album Cards - Horizontal Row */
+.album-cards {
+    display: flex;
+    gap: 70px; /* Space between each card */
+    overflow-x: auto;
+    padding-bottom: 10px;
+    align-items: center; /* Center align items vertically */
+}
+
+/* Album Card */
+.album-card {
+    text-align: center;
+    width: 120px; /* Adjust as needed */
+    flex: 0 0 auto; /* Prevent shrinking */
+    position: relative; /* Position for the play button */
+}
+
+/* Image Container for Overlay */
+.image-container {
+    position: relative;
+}
+
+/* Circular Album Image */
+.album-card img {
+    width: 175px; /* Set equal width and height */
+    height: 175px;
+    object-fit: cover;
+    border-radius: 0; /* Makes the image circular */
+}
+
+/* Album Name Styles */
+.album-name {
+    white-space: nowrap; /* Prevent text from wrapping to the next line */
+    overflow: hidden; /* Hide overflow text */
+    text-overflow: ellipsis; /* Add ellipsis if text overflows */
+    margin-top: 5px; /* Space between image and name */
+    color: white;
+}
+
+.play-button {
+    position: absolute;
+    bottom: 10px; /* Distance from the bottom */
+    right: -50px;  /* Distance from the right */
+    font-size: 2em; /* Adjust size as needed */
+    color: #fff; /* White color for play button */
+    display: none; /* Initially hidden */
+    cursor: pointer;
+    background-color: rgba(29, 185, 84, 0.8); /* Semi-transparent green background */
+    border-radius: 50%; /* Makes the background circular */
+    width: 50px; /* Width of the circular background */
+    height: 50px; /* Height of the circular background */
+    align-items: center; /* Center align items vertically */
+    justify-content: center; /* Center align items horizontally */
+    display: flex; /* Make the button a flex container to center the play icon */
+}
+
+/* Show Play Button on Hover */
+.artist-card:hover .play-button {
+    display: flex; /* Show play button when hovering over the artist card */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+    .main-content {
+        margin-left: 0;
+        padding: 20px;
+    }
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+    }
+    .search-bar {
+        width: 100%;
+        margin: 10px 0;
+    }
+}
+
+.footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background: linear-gradient(to right, #007BFF, #00BFFF);
+    z-index: 1000;
+}
+
+.footer-text {
+    font-size: 14px;           /* Sets the font size */
+    color: white;              /* Sets the text color to white */
+    line-height: 1.5;          /* Increases line height for better readability */
+    margin: 0;                 /* Removes default margin */
+    padding: 0;                /* Removes default padding */
+    text-align: left;          /* Aligns the text to the left */
+}
+
+.footer-text br {
+    content: "";               /* Ensures that <br> elements can be styled */
+    margin: 0;                 /* Removes margin around <br> */
+    line-height: 1.5;          /* Increases spacing between lines */
+}
+
+.sign-up-button {
+    padding: 10px 10px;
+    background-color: #ffffff;
+    color: #007BFF;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}

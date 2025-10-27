@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stoptify Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header and Navbar -->
+    <header>
+        <nav class="navbar">
+            <!-- Logo on the left -->
+            <div class="logo">
+                <a href="#">Stoptify</a>
+            </div>
+            
+            <!-- Search bar in the middle -->
+            <div class="search-bar">
+                <input type="text" placeholder="Search...">
+            </div>
+            
+            <!-- Sign In and Log In buttons on the right -->
+            <div class="auth-buttons">
+                <button class="signin-btn">Sign In</button>
+                <button class="signup-btn">Log In</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#">Your Library</a></li>
+            <li><a href="liked.html">Liked Songs</a></li>
+            <li><a href="#">Recently Played</a></li>
+        </ul>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+        <!-- Popular Artists Section -->
+        <section class="popular-artists">
+            <h3>Popular Artists</h3>
+            <div class="artist-cards">
+                <div class="artist-card">
+                    <div class="image-container">
+                        <img src="images/shub.jpg" alt="Shub">
+                        <div class="play-button">&#9658;</div> <!-- Play button icon -->
+                    </div>
+                    <p class="artist-name">Shub</p>
+                </div>
+                <div class="artist-card">
+                    <div class="image-container">
+                        <img src="images/ar.jpg" alt="AR Rahman">
+                        <div class="play-button">&#9658;</div>
+                    </div>
+                    <p class="artist-name">AR Rahman</p>
+                </div>
+                <div class="artist-card">
+                    <div class="image-container">
+                        <img src="images/arijit.jpg" alt="Arijit Singh">
+                        <div class="play-button">&#9658;</div>
+                    </div>
+                    <p class="artist-name">Arijit Singh</p>
+                </div>
+                <div class="artist-card">
+                    <div class="image-container">
+                        <img src="images/siddu.jpg" alt="Sidhu Moosewala">
+                        <div class="play-button">&#9658;</div>
+                    </div>
+                    <p class="artist-name">Sidhu Moosewala</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="popular-albums">
+            <h3>Popular Albums</h3>
+            <div class="album-cards">
+                <div class="album-card">
+                    <div class="image-container">
+                        <img src="images/glory.jpg" alt="Album 1"> <!-- Play button icon -->
+                        <div class="play-button">&#9658;</div>
+                    </div>
+                    <p class="album-name">Glory</p>
+                </div>
+                <div class="album-card">
+                    <div class="image-container">
+                        <img src="images/love.jpg" alt="Album 2">
+                        <div class="play-button">&#9658;</div>
+                    </div>
+                    <p class="album-name">One Love</p>
+                </div>
+                <div class="album-card">
+                    <div class="image-container">
+                        <img src="images/yum.jpg" alt="Album 3">
+                        <div class="play-button">&#9658;</div>
+                    </div>
+                    <p class="album-name">Tum Hi Ho</p>
+                </div>
+                <div class="album-card">
+                    <div class="image-container">
+                        <img src="images/295.jpg" alt="Album 4">
+                        <div class="play-button">&#9658;</div>
+                    </div>
+                    <p class="album-name">295</p>
+                </div>
+            </div>
+        </section>
+        
+        <footer class="footer">
+            <div class="footer-text">
+                Preview of Spotify<br>
+                Sign up to get unlimited songs and podcasts with occasional ads. No credit card needed.
+            </div>
+            <button class="sign-up-button">Sign Up</button>
+        </footer>
+        
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
